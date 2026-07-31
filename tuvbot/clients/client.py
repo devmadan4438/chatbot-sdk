@@ -18,7 +18,7 @@ class ChatClient:
             raise ValueError("Unsupported provider")
 
         http_client = HttpClient(
-            BASE_URLS[provider_name],
+            BASE_URLS[config.env][provider_name],
             config.api_key,
             config.timeout
         )

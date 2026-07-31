@@ -1,6 +1,5 @@
 from tuvbot.adapters.openai import OpenApiAdapter
 
-
 def test_adapter():
 
     adapter = OpenApiAdapter()
